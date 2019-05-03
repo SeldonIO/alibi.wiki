@@ -35,3 +35,5 @@
 11. If everything works, publish to real PyPI
 
     ```make push_pypi```
+
+12. Bump the version in alibi/version.py to 0.1.2dev
