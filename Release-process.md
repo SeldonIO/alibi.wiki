@@ -38,3 +38,5 @@
     ```make push_pypi```
 
 12. Bump the version in alibi/version.py to 0.1.2dev
+
+13. Change readthedocs.org default page to the newest version, e.g. 0.1.1
