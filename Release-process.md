@@ -13,9 +13,7 @@
    ```git push```
    ```git push origin v0.1.1```
 
-5. Generate CHANGELOG.md with [github_changelog_generator](https://github.com/github-changelog-generator/github-changelog-generator)
-
-    ```github_changelog_generator -t your-github-token SeldonIO/alibi```
+5. Add changed from the previous release to CHANGELOG.md, follow the style of [Keep a changelog](https://keepachangelog.com/en/1.0.0/)
 
 6. Commit the CHANGELOG.md to master and push
 
