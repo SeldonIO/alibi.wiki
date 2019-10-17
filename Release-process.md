@@ -17,6 +17,7 @@
 5. Push the change and the tag
 
    ```git push```
+
    ```git push origin v0.1.1```
 
 6. On Github a release will be automatically published when you pushed the tag, edit the release and copy the changes relevant to this release from CHANGELOG.md
