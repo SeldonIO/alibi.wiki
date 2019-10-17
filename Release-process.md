@@ -1,4 +1,6 @@
-0. `cd` somewhere and get a clean version of alibi: ` git clone git@github.com:SeldonIO/alibi.git`
+0. `cd` somewhere and get a clean version of alibi:
+
+   ``` git clone git@github.com:SeldonIO/alibi.git```
 
 1. Bump the version in alibi/version.py to the release version (e.g. 0.1.1dev to 0.1.1)
 
