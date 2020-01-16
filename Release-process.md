@@ -26,7 +26,7 @@
 
     ```make build_pypi```
 
-8. Publish the package on test PyPI to check everything is working fine
+8. Publish the package on test PyPI to check everything is working fine (run `pip install twine` if you don't have `twine` installed already)
 
     ```make push_pypi_test```
 
