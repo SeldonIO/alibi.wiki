@@ -2,7 +2,7 @@
 
    ``` git clone git@github.com:SeldonIO/alibi.git```
 
-1. Bump the version in alibi/version.py to the release version (e.g. 0.1.1dev to 0.1.1)
+1. Bump the version in `alibi/version.py` to the release version (e.g. 0.1.1dev to 0.1.1)
 
 2. Add any changes from the previous release to CHANGELOG.md, follow the style of [Keep a changelog](https://keepachangelog.com/en/1.0.0/)
 
@@ -38,4 +38,4 @@
 
     ```make push_pypi```
 
-11. Bump the version in alibi/version.py to 0.1.2dev and push
+11. Bump the version in `alibi/version.py` to the development version (e.g. 0.1.2 to 0.1.2dev) and push
