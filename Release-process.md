@@ -30,7 +30,7 @@
 
     ```make push_pypi_test```
 
-9. Check that it can be intalled from the test PyPI
+9. Check that it can be intalled from the test PyPI, in a clean conda/virtual environment run
 
     ```pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple alibi```
 
@@ -39,5 +39,3 @@
     ```make push_pypi```
 
 11. Bump the version in alibi/version.py to 0.1.2dev and push
-
-12. Change readthedocs.org default page to the newest version, e.g. 0.1.1
