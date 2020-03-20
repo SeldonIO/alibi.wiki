@@ -4,7 +4,7 @@
 
 1. Bump the version in `alibi/version.py` to the release version (e.g. 0.1.1dev to 0.1.1)
 
-2. Add any changes from the previous release to CHANGELOG.md, follow the style of [Keep a changelog](https://keepachangelog.com/en/1.0.0/)
+2. Add any changes from the previous release to CHANGELOG.md, follow the style of [Keep a changelog](https://keepachangelog.com/en/1.0.0/). Also update the citation in README.md.
 
 3. Commit the change with a message e.g.
 
