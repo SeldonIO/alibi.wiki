@@ -20,8 +20,6 @@
 
    ```git push origin v0.1.1```
 
-6. On Github a release will be automatically published when you pushed the tag, edit the release and copy the changes relevant to this release from CHANGELOG.md
-
 7. Build the python package
 
     ```make build_pypi```
@@ -37,5 +35,7 @@
 10. If everything works, publish to real PyPI
 
     ```make push_pypi```
+
+10.5. On Github a release will be automatically published when you pushed the tag, edit the release and copy the changes relevant to this release from CHANGELOG.md
 
 11. Bump the version in `alibi/version.py` to the development version (e.g. 0.1.2 to 0.1.2dev) and push
