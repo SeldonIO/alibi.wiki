@@ -4,7 +4,7 @@
 
 1. Bump the version in `alibi/version.py` to the release version (e.g. 0.1.1dev to 0.1.1)
 
-2. Add any changes from the previous release to CHANGELOG.md, follow the style of [Keep a changelog](https://keepachangelog.com/en/1.0.0/). Also update the citation in README.md.
+2. Add any changes from the previous release to CHANGELOG.md, follow the style of [Keep a changelog](https://keepachangelog.com/en/1.0.0/). Also update the citation in README.md. **Bonus:** If you `pip install grip` and then run `grip` in the command line from the root directory of alibi, it will serve `README.md` in the browser. You can change the path to `/CHANGELOG.md` to check if changes render properly. Github may rate-limit this so you may need to set up a personal access token.
 
 3. Commit the change with a message e.g.
 
@@ -20,22 +20,22 @@
 
    ```git push origin v0.1.1```
 
-7. Build the python package
+6. Build the python package
 
     ```make build_pypi```
 
-8. Publish the package on test PyPI to check everything is working fine (run `pip install twine` if you don't have `twine` installed already)
+7. Publish the package on test PyPI to check everything is working fine (run `pip install twine` if you don't have `twine` installed already)
 
     ```make push_pypi_test```
 
-9. Check that it can be intalled from the test PyPI, in a clean conda/virtual environment run
+8. Check that it can be intalled from the test PyPI, in a clean conda/virtual environment run
 
     ```pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple alibi```
 
-10. If everything works, publish to real PyPI
+9. If everything works, publish to real PyPI
 
     ```make push_pypi```
 
-10.5. On Github a release will be automatically published when you pushed the tag, edit the release and copy the changes relevant to this release from CHANGELOG.md
+10. On Github a release will be automatically published when you pushed the tag, edit the release and copy the changes relevant to this release from CHANGELOG.md
 
 11. Bump the version in `alibi/version.py` to the development version (e.g. 0.1.2 to 0.1.2dev) and push
