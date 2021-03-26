@@ -28,11 +28,11 @@
 
     ```make push_pypi_test```
 
-8. Check that it can be intalled from the test PyPI, in a clean conda/virtual environment run
+8. Check that it can be installed from the test PyPI, in a clean conda/virtual environment run
 
     ```pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple alibi```
 
-9. If everything works, publish to real PyPI
+9. As a minimum check that you can `import alibi` and `from alibi.explainers import *` without issues. If everything works, publish to real PyPI
 
     ```make push_pypi```
 
