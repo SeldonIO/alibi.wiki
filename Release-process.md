@@ -4,7 +4,7 @@
 
 1. Bump the version in `alibi/version.py` to the release version (e.g. 0.1.1dev to 0.1.1)
 
-2. Add any changes from the previous release to CHANGELOG.md, follow the style of [Keep a changelog](https://keepachangelog.com/en/1.0.0/). Also update the citation in README.md (**NB:** Only applied to Alibi Detect). **Bonus:** If you `pip install grip` and then run `grip` in the command line from the root directory of alibi, it will serve `README.md` in the browser. You can change the path to `/CHANGELOG.md` to check if changes render properly. Github may rate-limit this so you may need to set up a personal access token.
+2. Add any changes from the previous release to `CHANGELOG.md`, follow the style of [Keep a changelog](https://keepachangelog.com/en/1.0.0/). Also update `CITATION.cff` `version` and `date-released` fields. **Bonus:** If you `pip install grip` and then run `grip` in the command line from the root directory of alibi, it will serve `README.md` in the browser. You can change the path to `/CHANGELOG.md` to check if changes render properly. Github may rate-limit this so you may need to set up a personal access token.
 
 3. Commit the change with a message e.g.
 
