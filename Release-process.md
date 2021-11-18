@@ -36,6 +36,6 @@
 
     ```make push_pypi```
 
-10. On Github a release will be automatically published when you pushed the tag, edit the release (go to Releases -> click on the new tag -> Edit) and copy the changes relevant to this release from CHANGELOG.md
+10. On Github a release will be automatically published when you pushed the tag, edit the release (go to Releases -> click on the new tag -> Create release from tag) and copy the changes relevant to this release from CHANGELOG.md
 
 11. Bump the version in `alibi/version.py` to the next development version (e.g. 0.1.1 to 0.1.2dev) and push
