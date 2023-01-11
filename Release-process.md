@@ -32,7 +32,7 @@
 
     ```pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple alibi --no-cache-dir```
 
-9. As a minimum check that you can `import alibi`, check `alibi.__version__` and `alibi.__path__` (**NB:** you may need to `cd` out of the current directory to import the newly installed version of `alibi` rather than the sources residing in the `alibi` folder) and `from alibi.explainers import *` without issues. If everything works, publish to real PyPI
+9. As a minimum check that you can `import alibi`, check `alibi.__version__` and `alibi.__path__` (**NB:** you may need to `cd` out of the current directory to import the newly installed version of `alibi` rather than the sources residing in the `alibi` folder - to make sure, check the `alibi.__path__` variable) and `from alibi.explainers import *` without issues. If everything works, publish to real PyPI
 
     ```make push_pypi```
 
